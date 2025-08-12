@@ -1,0 +1,27 @@
+{
+  "name": "picture-subtitle-generator",
+  "version": "1.0.0",
+  "description": "A web-based tool for adding subtitles to images with cutting effects",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "image",
+    "subtitle",
+    "generator",
+    "canvas",
+    "web",
+    "cutting-effect"
+  ],
+  "author": "huang2bo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/huang2bo/FirstTry.git"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
